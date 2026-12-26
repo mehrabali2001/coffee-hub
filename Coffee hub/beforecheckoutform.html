@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Checkout - Brew Haha Coffeehouse</title>
+  <meta name="description" content="Complete your online order from Brew Haha Coffeehouse securely. Fast pickup and express local delivery available.">
+  
+  <link rel="icon" type="image/png" href="image/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- CSS Dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+        <div class="d-flex align-items-center gap-3">
+          <span class="top-bar-badge"><i class="fa-solid fa-lock text-warning me-1"></i> 256-Bit SSL Encrypted Checkout</span>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <a href="tel:9006847338" class="small"><i class="fa-solid fa-phone me-1 text-warning"></i> Need help? +91 9006847338</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="container">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-8 col-md-4">
+          <a href="index.html" class="brand-logo-wrap">
+            <img src="image/logo.png" alt="Brew Haha Logo">
+            <div>
+              <h1 class="brand-name">Brew Haha</h1>
+              <span class="brand-tagline">Secure Checkout</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-4 col-md-8 text-end">
+          <a href="order-online.html" class="btn btn-outline-dark btn-sm rounded-pill px-3">
+            <i class="fa-solid fa-arrow-left me-1"></i> Back to Menu
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Checkout Hero Banner -->
+  <div class="page-banner py-4">
+    <div class="container">
+      <h1 class="h2 mb-1 text-white">Finalize Your Order</h1>
+      <p class="small text-white-50">Please review your items and enter contact & delivery details below.</p>
+    </div>
+  </div>
+
+  <!-- Checkout Content Section -->
+  <main class="py-5" style="background: var(--cream);">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Left: Checkout Form -->
+        <div class="col-lg-7 col-12">
+          <div class="form-card">
+            <h3 class="h4 fw-bold mb-4"><i class="fa-solid fa-user-check me-2 text-warning"></i> Customer Information</h3>
+
+            <form id="checkout-main-form">
+              <!-- Name Row -->
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label for="fname" class="form-label">First Name <span class="req">*</span></label>
+                  <input type="text" id="fname" class="form-control" placeholder="John" required>
+                </div>
+                <div class="col-sm-6">
+                  <label for="lname" class="form-label">Last Name <span class="req">*</span></label>
+                  <input type="text" id="lname" class="form-control" placeholder="Doe" required>
+                </div>
+              </div>
+
+              <!-- Contact Row -->
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label for="email" class="form-label">Email Address <span class="req">*</span></label>
+                  <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                </div>
+                <div class="col-sm-6">
+                  <label for="phone" class="form-label">Phone Number <span class="req">*</span></label>
+                  <input type="tel" id="phone" class="form-control" placeholder="+91 9876543210" required>
+                </div>
+              </div>
+
+              <!-- Order Type Options -->
+              <div class="mb-4">
+                <label class="form-label d-block">Order Option <span class="req">*</span></label>
+                <div class="row g-3">
+                  <div class="col-6">
+                    <input type="radio" class="btn-check" name="orderType" id="typePickup" value="pickup" checked onchange="toggleAddressField(false)">
+                    <label class="btn btn-outline-dark w-100 py-3 rounded-3" for="typePickup">
+                      <i class="fa-solid fa-store d-block fs-4 mb-2 text-warning"></i>
+                      <strong>In-Store Pickup</strong>
+                      <div class="small text-muted">Ready in 10-15 mins</div>
+                    </label>
+                  </div>
+                  <div class="col-6">
+                    <input type="radio" class="btn-check" name="orderType" id="typeDelivery" value="delivery" onchange="toggleAddressField(true)">
+                    <label class="btn btn-outline-dark w-100 py-3 rounded-3" for="typeDelivery">
+                      <i class="fa-solid fa-truck d-block fs-4 mb-2 text-warning"></i>
+                      <strong>Doorstep Delivery</strong>
+                      <div class="small text-muted">30-40 mins</div>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Address Field (hidden for pickup by default) -->
+              <div class="mb-3" id="addressContainer" style="display: none;">
+                <label for="address" class="form-label">Delivery Street Address <span class="req">*</span></label>
+                <input type="text" id="address" class="form-control" placeholder="House #, Street name, Landmark, Pin code">
+              </div>
+
+              <!-- Barista Note -->
+              <div class="mb-4">
+                <label for="orderNotes" class="form-label">Special Notes for the Barista (Optional)</label>
+                <textarea id="orderNotes" class="form-control" rows="2" placeholder="e.g., Extra hot, oat milk substitute, light ice..."></textarea>
+              </div>
+
+              <!-- Payment Method Selection -->
+              <h3 class="h4 fw-bold mb-3 pt-3 border-top"><i class="fa-solid fa-credit-card me-2 text-warning"></i> Payment Method</h3>
+              
+              <div class="row g-3 mb-3">
+                <div class="col-4">
+                  <input type="radio" class="btn-check" name="payMethod" id="payUPI" value="upi" checked>
+                  <label class="btn btn-outline-dark w-100 py-2 rounded-3 text-center" for="payUPI">
+                    <i class="fa-solid fa-qrcode d-block mb-1 text-warning"></i>
+                    <small class="fw-bold">UPI / QR</small>
+                  </label>
+                </div>
+                <div class="col-4">
+                  <input type="radio" class="btn-check" name="payMethod" id="payCard" value="card">
+                  <label class="btn btn-outline-dark w-100 py-2 rounded-3 text-center" for="payCard">
+                    <i class="fa-solid fa-credit-card d-block mb-1 text-warning"></i>
+                    <small class="fw-bold">Card</small>
+                  </label>
+                </div>
+                <div class="col-4">
+                  <input type="radio" class="btn-check" name="payMethod" id="payCash" value="cash">
+                  <label class="btn btn-outline-dark w-100 py-2 rounded-3 text-center" for="payCash">
+                    <i class="fa-solid fa-money-bill-wave d-block mb-1 text-warning"></i>
+                    <small class="fw-bold">Pay At Cafe</small>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" id="termsCheck" required>
+                <label class="form-check-label small text-muted" for="termsCheck">
+                  I agree to the order terms & conditions and confirm that the contact info provided is accurate.
+                </label>
+              </div>
+
+              <button type="submit" class="btn-brew w-100 py-3 fs-5" id="place-order-btn">
+                <i class="fa-solid fa-lock me-2"></i> Place Order Now
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: Order Summary -->
+        <div class="col-lg-5 col-12">
+          <div class="form-card sticky-top" style="top: 100px;">
+            <h3 class="h4 fw-bold mb-3 d-flex justify-content-between align-items-center">
+              <span><i class="fa-solid fa-receipt me-2 text-warning"></i> Order Summary</span>
+              <span class="badge bg-warning text-dark fs-6" id="summary-count-badge">0 items</span>
+            </h3>
+
+            <!-- Dynamic Items List -->
+            <div id="checkout-items-list" class="mb-4" style="max-height: 300px; overflow-y: auto;">
+              <!-- Populated via script -->
+            </div>
+
+            <!-- Price Breakdown -->
+            <div class="border-top pt-3">
+              <div class="d-flex justify-content-between text-muted mb-2">
+                <span>Subtotal</span>
+                <span id="summary-subtotal">₹0.00</span>
+              </div>
+              <div class="d-flex justify-content-between text-muted mb-2">
+                <span>Estimated Tax (5%)</span>
+                <span id="summary-tax">₹0.00</span>
+              </div>
+              <div class="d-flex justify-content-between text-muted mb-3">
+                <span>Pickup / Packaging</span>
+                <span class="text-success fw-bold">FREE</span>
+              </div>
+
+              <!-- Coupon Code -->
+              <div class="input-group mb-3">
+                <input type="text" id="couponCode" class="form-control form-control-sm" placeholder="Promo code (try 'BREW10')">
+                <button class="btn btn-outline-dark btn-sm" type="button" onclick="applyCoupon()">Apply</button>
+              </div>
+
+              <div class="d-flex justify-content-between fs-4 fw-bold pt-3 border-top text-primary">
+                <span>Grand Total</span>
+                <span id="summary-grandtotal" class="text-warning">₹0.00</span>
+              </div>
+            </div>
+
+            <div class="mt-4 p-3 rounded-3 bg-light text-center small text-muted">
+              <i class="fa-solid fa-shield-heart text-success me-1"></i> Your personal details are never shared. Safe & secure payment.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Order Success Modal -->
+  <div class="modal fade" id="orderSuccessModal" tabindex="-1" aria-hidden="true" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center p-4 border-0 shadow-lg">
+        <div class="modal-body">
+          <div class="header-icon-circle bg-success text-white mx-auto mb-3" style="width: 70px; height: 70px; font-size: 2rem;">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <h2 class="h3 fw-bold mb-2">Order Confirmed!</h2>
+          <p class="text-muted mb-3" id="modalOrderDetails">
+            Thank you! Your order has been placed. Our baristas are preparing your items fresh right now.
+          </p>
+          <div class="p-3 bg-light rounded-3 mb-4 text-start small">
+            <div><strong>Order ID:</strong> <span id="modalOrderId" class="text-warning fw-bold"></span></div>
+            <div><strong>Estimated Time:</strong> 12-15 minutes</div>
+            <div><strong>Pickup Location:</strong> Sohna Road 13245, OP</div>
+          </div>
+          <a href="index.html" class="btn-brew w-100" onclick="localStorage.removeItem('brewhaha_cart_data');">
+            Return to Homepage
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer py-4">
+    <div class="container text-center">
+      <p class="mb-0 small text-white-50">&copy; 2026 Brew Haha Coffeehouse. Secure Checkout Experience.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="index.js"></script>
+  <script>
+    function toggleAddressField(show) {
+      const container = document.getElementById('addressContainer');
+      const input = document.getElementById('address');
+      if (show) {
+        container.style.display = 'block';
+        input.setAttribute('required', 'true');
+      } else {
+        container.style.display = 'none';
+        input.removeAttribute('required');
+      }
+    }
+
+    let discountPercent = 0;
+
+    function renderCheckoutSummary() {
+      const itemsList = document.getElementById('checkout-items-list');
+      const subtotalEl = document.getElementById('summary-subtotal');
+      const taxEl = document.getElementById('summary-tax');
+      const grandTotalEl = document.getElementById('summary-grandtotal');
+      const countBadge = document.getElementById('summary-count-badge');
+
+      if (!itemsList) return;
+
+      const items = Cart.items;
+      countBadge.textContent = `${Cart.getTotalCount()} items`;
+
+      if (items.length === 0) {
+        itemsList.innerHTML = `
+          <div class="text-center py-4 text-muted">
+            <i class="fa-solid fa-bag-shopping fa-2x mb-2 text-warning"></i>
+            <p>Your cart is empty.</p>
+            <a href="order-online.html" class="btn btn-sm btn-brew">Add Items Now</a>
+          </div>
+        `;
+        subtotalEl.textContent = '₹0.00';
+        taxEl.textContent = '₹0.00';
+        grandTotalEl.textContent = '₹0.00';
+        document.getElementById('place-order-btn').disabled = true;
+        return;
+      }
+
+      document.getElementById('place-order-btn').disabled = false;
+      itemsList.innerHTML = '';
+
+      let subtotal = 0;
+      items.forEach(item => {
+        const itemTotal = item.price * item.quantity;
+        subtotal += itemTotal;
+
+        const row = document.createElement('div');
+        row.className = 'd-flex align-items-center justify-content-between py-2 border-bottom';
+        row.innerHTML = `
+          <div class="d-flex align-items-center gap-2">
+            <img src="${Security.escapeHTML(item.imgSrc)}" style="width: 42px; height: 42px; object-fit: cover; border-radius: 6px;" onerror="this.src='image/coffe-cup.png'">
+            <div>
+              <div class="fw-bold small">${Security.escapeHTML(item.title)}</div>
+              <small class="text-muted">${item.quantity} × ₹${item.price.toFixed(2)}</small>
+            </div>
+          </div>
+          <span class="fw-bold text-dark">₹${itemTotal.toFixed(2)}</span>
+        `;
+        itemsList.appendChild(row);
+      });
+
+      const discount = (subtotal * discountPercent) / 100;
+      const discountedSubtotal = Math.max(0, subtotal - discount);
+      const tax = discountedSubtotal * 0.05;
+      const grandTotal = discountedSubtotal + tax;
+
+      subtotalEl.textContent = `₹${subtotal.toFixed(2)}` + (discount > 0 ? ` (-₹${discount.toFixed(2)})` : '');
+      taxEl.textContent = `₹${tax.toFixed(2)}`;
+      grandTotalEl.textContent = `₹${grandTotal.toFixed(2)}`;
+    }
+
+    function applyCoupon() {
+      const codeInput = document.getElementById('couponCode');
+      const code = codeInput.value.trim().toUpperCase();
+
+      if (code === 'BREW10') {
+        discountPercent = 10;
+        BrewToast.show('Promo code applied: 10% Discount!', 'success');
+        renderCheckoutSummary();
+      } else if (code) {
+        BrewToast.show('Invalid promo code.', 'error');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCheckoutSummary();
+
+      const form = document.getElementById('checkout-main-form');
+      if (form) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+
+          if (Cart.items.length === 0) {
+            BrewToast.show('Your cart is empty! Please add items before checking out.', 'error');
+            return;
+          }
+
+          const fname = document.getElementById('fname').value.trim();
+          const email = document.getElementById('email').value.trim();
+          const phone = document.getElementById('phone').value.trim();
+
+          if (!fname || !Security.isValidEmail(email) || !Security.isValidPhone(phone)) {
+            BrewToast.show('Please provide valid name, email, and phone number.', 'error');
+            return;
+          }
+
+          const orderId = 'BH-' + Math.floor(100000 + Math.random() * 900000);
+          document.getElementById('modalOrderId').textContent = orderId;
+
+          const modal = new bootstrap.Modal(document.getElementById('orderSuccessModal'));
+          modal.show();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

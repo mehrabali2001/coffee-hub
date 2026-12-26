@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew Haha Coffeehouse - Artisanal Coffee & Fresh Bakery</title>
+  <meta name="description" content="Welcome to Brew Haha Coffeehouse - A family-owned coffee shop in Overland Park offering on-location roasted coffee, fresh daily pastries, made-to-order crepes, and catering.">
+  
+  <!-- Favicon & Fonts -->
+  <link rel="icon" type="image/png" href="image/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- CSS Dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+        <div class="d-flex align-items-center gap-3">
+          <span class="top-bar-badge">
+            <span class="pulse"></span> Open Today: 7:00 AM - 7:00 PM
+          </span>
+          <span class="d-none d-md-inline text-muted">|</span>
+          <button class="btn-replay-magic" id="btn-replay-intro" title="Play Magical Coffee Intro Animation">
+            <i class="fa-solid fa-wand-magic-sparkles me-1"></i> Replay Magic Intro
+          </button>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <a href="tel:9006847338" class="small"><i class="fa-solid fa-phone me-1 text-warning"></i> +91 9006847338</a>
+          <span class="text-muted">|</span>
+          <a href="contact.html" class="small"><i class="fa-solid fa-location-dot me-1 text-warning"></i> Sohna Road, Overland Park</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container">
+      <div class="row align-items-center justify-content-between gy-3">
+        <!-- Logo -->
+        <div class="col-lg-3 col-md-4 col-8">
+          <a href="index.html" class="brand-logo-wrap">
+            <img src="image/logo.png" alt="Brew Haha Logo">
+            <div>
+              <h1 class="brand-name">Brew Haha</h1>
+              <span class="brand-tagline">Coffeehouse & Bakery</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Contact Pill (Desktop) -->
+        <div class="col-lg-3 col-md-4 d-none d-lg-block">
+          <div class="header-contact-item">
+            <div class="header-icon-circle">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <div class="header-contact-text">
+              <span>Call Us Anytime</span>
+              <a href="tel:9006847338"><strong>+91 9006847338</strong></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Address Pill (Desktop) -->
+        <div class="col-lg-3 col-md-4 d-none d-xl-block">
+          <div class="header-contact-item">
+            <div class="header-icon-circle">
+              <i class="fa-solid fa-mug-saucer"></i>
+            </div>
+            <div class="header-contact-text">
+              <span>Visit Our Cafe</span>
+              <strong>Sohna Road 13245, OP</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Button & Cart -->
+        <div class="col-lg-3 col-md-4 col-4 text-end">
+          <div class="d-flex align-items-center justify-content-end gap-3">
+            <a href="order-online.html" class="btn-brew d-none d-sm-inline-flex">
+              <i class="fa-solid fa-bag-shopping"></i> Order Online
+            </a>
+            <button class="btn btn-outline-dark rounded-circle p-2 open-cart-btn position-relative" title="View Cart">
+              <i class="fa-solid fa-cart-shopping fs-5"></i>
+              <span class="cart-count floating-cart-badge" style="display: none;">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Main Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-navbar">
+    <div class="container">
+      <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars fs-3 text-warning"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html"><i class="fa-solid fa-house me-1 small"></i> Home</a>
+          </li>
+          
+          <!-- Locations Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Locations
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="trailer.html"><i class="fa-solid fa-truck-moving me-2 text-warning"></i> Coffee Trailer</a></li>
+              <li><a class="dropdown-item" href="location-information.html"><i class="fa-solid fa-map-location-dot me-2 text-warning"></i> Location Info</a></li>
+              <li><a class="dropdown-item" href="event-booking.html"><i class="fa-solid fa-calendar-check me-2 text-warning"></i> Event Booking</a></li>
+              <li><a class="dropdown-item" href="coffeecatering.html"><i class="fa-solid fa-utensils me-2 text-warning"></i> Coffee Catering</a></li>
+            </ul>
+          </li>
+
+          <!-- Menu Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="order-online.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Menu
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="order-online.html#popular"><i class="fa-solid fa-star me-2 text-warning"></i> Most Popular</a></li>
+              <li><a class="dropdown-item" href="order-online.html#coffee"><i class="fa-solid fa-mug-hot me-2 text-warning"></i> Specialty Coffee</a></li>
+              <li><a class="dropdown-item" href="order-online.html#tea"><i class="fa-solid fa-leaf me-2 text-warning"></i> Artisan Teas</a></li>
+              <li><a class="dropdown-item" href="order-online.html#pastries"><i class="fa-solid fa-cookie-bite me-2 text-warning"></i> Fresh Pastries</a></li>
+              <li><a class="dropdown-item" href="order-online.html#crepes"><i class="fa-solid fa-bread-slice me-2 text-warning"></i> Crepes & Sandwiches</a></li>
+            </ul>
+          </li>
+
+          <!-- Wholesale Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Wholesale
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="coffebeanssyrup.html"><i class="fa-solid fa-seedling me-2 text-warning"></i> Coffee Beans & Syrups</a></li>
+              <li><a class="dropdown-item" href="pastry.html"><i class="fa-solid fa-cake-candles me-2 text-warning"></i> Wholesale Pastries</a></li>
+            </ul>
+          </li>
+
+          <!-- Giving Back Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Giving Back
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="fundraises.html"><i class="fa-solid fa-hand-holding-heart me-2 text-warning"></i> School Fundraisers</a></li>
+              <li><a class="dropdown-item" href="coffee4heros.html"><i class="fa-solid fa-shield-heart me-2 text-warning"></i> Coffee 4 Heroes</a></li>
+              <li><a class="dropdown-item" href="donation.html"><i class="fa-solid fa-gift me-2 text-warning"></i> Community Donations</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html"><i class="fa-solid fa-envelope me-1 small"></i> Contact</a>
+          </li>
+        </ul>
+
+        <!-- Social Media Header Links -->
+        <div class="header-social d-none d-lg-flex">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Modern UI/UX Coffee Image -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6 col-md-12">
+          <div class="section-pill pill-dark">
+            <i class="fa-solid fa-fire-burner"></i> On-Site Small Batch Roasting
+          </div>
+          <h2 class="hero-title">
+            Brew Haha <span>Coffeehouse</span> & Bakery
+          </h2>
+          <p class="hero-desc">
+            A family-owned sanctuary with a relaxing, unhurried vibe where you can enjoy handcrafted espresso, freshly baked morning pastries, or slow conversations with friends.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a href="order-online.html" class="btn-brew">
+              <i class="fa-solid fa-mug-hot"></i> Order Online
+            </a>
+            <a href="#aiMatchmaker" class="btn-ai-sparkle">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> AI Coffee Matchmaker
+            </a>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="hero-stats">
+            <div>
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Organic Beans</span>
+            </div>
+            <div>
+              <span class="stat-num">25+</span>
+              <span class="stat-label">Craft Drinks</span>
+            </div>
+            <div>
+              <span class="stat-num">15k+</span>
+              <span class="stat-label">Happy Guests</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-12">
+          <!-- Modern UI/UX Coffee Hero Card -->
+          <div class="hero-image-card">
+            <img src="image/hero-coffee.jpg" alt="Artisan Latte with Intricate Foam Art" class="img-fluid">
+            
+            <!-- Top Floating Tag -->
+            <div class="hero-tag-top">
+              <i class="fa-solid fa-star text-warning"></i> 4.9/5 Rating (2.4k+ Reviews)
+            </div>
+
+            <!-- Bottom Floating Glass Badge -->
+            <div class="hero-badge-float">
+              <div class="d-flex align-items-center gap-3">
+                <div class="header-icon-circle bg-warning text-dark">
+                  <i class="fa-solid fa-award"></i>
+                </div>
+                <div>
+                  <strong class="d-block text-warning">Artisanal Micro-Roast</strong>
+                  <small class="text-white-50">Single-origin beans roasted daily</small>
+                </div>
+              </div>
+              <a href="order-online.html" class="btn btn-sm btn-outline-light rounded-pill px-3 d-none d-md-inline-block">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🤖 NEW AI COFFEE MATCHMAKER SECTION -->
+  <section class="ai-match-section" id="aiMatchmaker">
+    <div class="container" id="ai-matchmaker-container">
+      <div class="text-center mb-5">
+        <span class="section-pill pill-ai"><i class="fa-solid fa-microchip-ai me-1"></i> AI Powered Taste Intelligence</span>
+        <h2 class="display-6 fw-bold text-white">Find Your Perfect Brew with AI</h2>
+        <p class="text-white-50 mx-auto" style="max-width: 600px;">
+          Select your current mood and taste preferences. Our AI barista analyzes 25+ flavor notes to generate your custom recommended coffee recipe in real-time.
+        </p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Quiz Control Card -->
+        <div class="col-lg-7 col-12">
+          <div class="ai-quiz-card">
+            
+            <!-- Step 1: Mood -->
+            <div class="mb-4">
+              <label class="form-label text-warning fw-bold mb-2">1. What's your vibe or energy level right now?</label>
+              <div class="row g-2">
+                <div class="col-sm-6">
+                  <button type="button" class="ai-option-btn selected" data-quiz-type="mood" data-quiz-val="focused">
+                    <i class="fa-solid fa-bolt text-warning"></i>
+                    <div><strong>High Focus & Energy</strong><small class="d-block text-white-50">Work or study mode</small></div>
+                  </button>
+                </div>
+                <div class="col-sm-6">
+                  <button type="button" class="ai-option-btn" data-quiz-type="mood" data-quiz-val="relaxed">
+                    <i class="fa-solid fa-book-open-reader text-info"></i>
+                    <div><strong>Calm & Relaxing</strong><small class="d-block text-white-50">Smooth conversation</small></div>
+                  </button>
+                </div>
+                <div class="col-sm-6">
+                  <button type="button" class="ai-option-btn" data-quiz-type="mood" data-quiz-val="sweet">
+                    <i class="fa-solid fa-cookie text-danger"></i>
+                    <div><strong>Sweet Tooth Craving</strong><small class="d-block text-white-50">Dessert in a cup</small></div>
+                  </button>
+                </div>
+                <div class="col-sm-6">
+                  <button type="button" class="ai-option-btn" data-quiz-type="mood" data-quiz-val="refresh">
+                    <i class="fa-solid fa-snowflake text-primary"></i>
+                    <div><strong>Chilled & Refreshing</strong><small class="d-block text-white-50">Cold afternoon fuel</small></div>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Roast & Temperature -->
+            <div class="mb-4">
+              <label class="form-label text-warning fw-bold mb-2">2. Preferred Roast & Temp</label>
+              <div class="row g-2">
+                <div class="col-sm-6">
+                  <button type="button" class="ai-option-btn selected" data-quiz-type="roast" data-quiz-val="medium">
+                    <i class="fa-solid fa-fire text-warning"></i>
+                    <div><strong>Balanced Medium Roast</strong><small class="d-block text-white-50">Nutty caramel notes</small></div>
+                  </button>
+                </div>
+                <div class="col-sm-6">
+                  <button type="button" class="ai-option-btn" data-quiz-type="roast" data-quiz-val="dark">
+                    <i class="fa-solid fa-fire-burner text-danger"></i>
+                    <div><strong>Bold Dark French Roast</strong><small class="d-block text-white-50">Intense smoky finish</small></div>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Milk -->
+            <div class="mb-4">
+              <label class="form-label text-warning fw-bold mb-2">3. Milk Preference</label>
+              <div class="row g-2">
+                <div class="col-4">
+                  <button type="button" class="ai-option-btn selected text-center justify-content-center" data-quiz-type="milk" data-quiz-val="oat">
+                    <strong>🌱 Oat Milk</strong>
+                  </button>
+                </div>
+                <div class="col-4">
+                  <button type="button" class="ai-option-btn text-center justify-content-center" data-quiz-type="milk" data-quiz-val="whole">
+                    <strong>🥛 Whole Milk</strong>
+                  </button>
+                </div>
+                <div class="col-4">
+                  <button type="button" class="ai-option-btn text-center justify-content-center" data-quiz-type="milk" data-quiz-val="black">
+                    <strong>☕ Black / None</strong>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-ai-sparkle w-100 py-3 fs-5 justify-content-center" id="ai-generate-match-btn">
+              <i class="fa-solid fa-wand-magic-sparkles me-2"></i> Generate AI Recommendation
+            </button>
+          </div>
+        </div>
+
+        <!-- AI Result Presentation Card -->
+        <div class="col-lg-5 col-12">
+          <div class="ai-quiz-card h-100 d-flex flex-column justify-content-center">
+            
+            <!-- Loading state -->
+            <div id="ai-match-loading" class="text-center py-5" style="display: none;">
+              <div class="header-icon-circle bg-warning text-dark mx-auto mb-3" style="width:60px; height:60px; font-size:1.6rem;">
+                <i class="fa-solid fa-microchip fa-spin"></i>
+              </div>
+              <h4 class="text-white fw-bold">Analyzing Taste Profile...</h4>
+              <p class="text-white-50 small">Matching aroma notes, bean origin, and extraction temperature...</p>
+            </div>
+
+            <!-- AI Result Box -->
+            <div class="ai-result-box" id="ai-match-result" style="display: block;">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning text-dark fs-6" id="ai-result-score">98% AI Match</span>
+                <span class="text-white-50 small"><i class="fa-solid fa-brain me-1"></i> Tailored Recipe</span>
+              </div>
+
+              <div class="text-center mb-3">
+                <img src="image/c14.jpeg" alt="Recommended Coffee" class="rounded-3 shadow mx-auto mb-3" id="ai-result-img" style="width: 120px; height: 120px; object-fit: cover;">
+                <h3 class="h4 fw-bold text-white mb-1" id="ai-result-title">Nitro Cold Brew with Vanilla Cream</h3>
+                <p class="text-white-50 small mb-2" id="ai-result-desc">Silky low-acidity 24h cold brew balanced with creamy oat milk notes.</p>
+                <div class="fs-4 fw-bold text-warning mb-3" id="ai-result-price">₹155</div>
+              </div>
+
+              <button class="btn-brew w-100 text-center" id="ai-result-add-btn">
+                <i class="fa-solid fa-cart-plus me-2"></i> Add AI Pick to Cart
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Pillars Section (Energize, Sweeten, Savor, Fuel Up) -->
+  <section class="py-5" style="background: var(--cream-alt);">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="section-pill">Our Specialties</span>
+        <h2 class="display-6 fw-bold">Handcrafted Daily For You</h2>
+        <p class="text-muted mx-auto" style="max-width: 600px;">
+          From our signature roasted coffee beans to made-from-scratch pastries and hot crepes, experience the difference of genuine craft.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Pillar 1 -->
+        <div class="col-xl-3 col-md-6 col-12">
+          <div class="feature-card">
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <span class="badge bg-secondary mb-2 align-self-start">ENERGIZE</span>
+            <h3>Specialty Coffee</h3>
+            <p>On-location roasted beans, rich espressos, silky cortados, and 24-hour slow cold brew.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="col-xl-3 col-md-6 col-12">
+          <div class="feature-card">
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-cookie-bite"></i>
+            </div>
+            <span class="badge bg-secondary mb-2 align-self-start">SWEETEN</span>
+            <h3>Fresh Pastries</h3>
+            <p>Muffins, artisan cupcakes, scones, and cookies baked fresh every single morning.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="col-xl-3 col-md-6 col-12">
+          <div class="feature-card">
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-stroopwafel"></i>
+            </div>
+            <span class="badge bg-secondary mb-2 align-self-start">SAVOR</span>
+            <h3>Made-To-Order Crepes</h3>
+            <p>Sweet fruit-loaded and savory gourmet crepes crafted fresh right before your eyes.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="col-xl-3 col-md-6 col-12">
+          <div class="feature-card">
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-burger"></i>
+            </div>
+            <span class="badge bg-secondary mb-2 align-self-start">FUEL UP</span>
+            <h3>House Sandwiches</h3>
+            <p>Wholesome, filling house-made paninis, burritos, and breakfast wraps to power your day.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about-section">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6 col-12">
+          <div class="about-img-box">
+            <img src="image/about-family.jpg" alt="Brew Haha Family & Coffee Craft">
+            <div class="about-experience-badge">
+              <strong>12+</strong>
+              <span>Years of Community</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-12 ps-lg-5">
+          <span class="section-pill">Our Story & Heritage</span>
+          <h2 class="display-5 fw-bold mb-4">Welcome to the Brew Haha Family</h2>
+          <p class="lead text-muted mb-4">
+            Brew Haha Coffee was born not only out of a love for artisan coffee but also a deep love for community connection.
+          </p>
+          <p class="text-muted mb-4">
+            We believe that everyone needs authentic personal connections with others, and that there is no better way to foster those relationships than by relaxing in a comfortable, welcoming environment over a delicious warm cup of coffee or handcrafted tea.
+          </p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-3">
+                <i class="fa-solid fa-circle-check text-warning fs-4"></i>
+                <div>
+                  <strong>Direct Trade Beans</strong>
+                  <div class="small text-muted">Ethically sourced</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-3">
+                <i class="fa-solid fa-circle-check text-warning fs-4"></i>
+                <div>
+                  <strong>House-made Syrups</strong>
+                  <div class="small text-muted">No artificial additives</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-3">
+                <i class="fa-solid fa-circle-check text-warning fs-4"></i>
+                <div>
+                  <strong>Mobile Coffee Trailer</strong>
+                  <div class="small text-muted">Weddings & parties</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-3">
+                <i class="fa-solid fa-circle-check text-warning fs-4"></i>
+                <div>
+                  <strong>Giving Back 25%</strong>
+                  <div class="small text-muted">Local community support</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="contact.html" class="btn-brew">
+            <i class="fa-solid fa-paper-plane"></i> Get In Touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Menu Showcase -->
+  <section class="py-5" style="background: var(--cream);">
+    <div class="container py-4">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-5">
+        <div>
+          <span class="section-pill">Hand-Selected</span>
+          <h2 class="display-6 fw-bold mb-0">Customer Favorite Picks</h2>
+        </div>
+        <a href="order-online.html" class="btn-brew-outline">
+          View All Menu Items <i class="fa-solid fa-arrow-right ms-2"></i>
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <!-- Item 1 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag">Best Seller</span>
+              <img src="image/ep2.webp" alt="Cappuccino">
+            </div>
+            <div class="product-body">
+              <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <h3 class="product-title">Classic Cappuccino</h3>
+              <p class="product-desc">Rich double espresso topped with dense, velvety micro-foam.</p>
+              <div class="product-footer">
+                <span class="product-price">₹205</span>
+                <button class="btn-add-cart" title="Add to Cart" data-action="add-to-cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag">Signature</span>
+              <img src="image/c11.jpeg" alt="Americano">
+            </div>
+            <div class="product-body">
+              <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <h3 class="product-title">Artisan Americano</h3>
+              <p class="product-desc">Smooth espresso poured over filtered hot water, preserving floral crema.</p>
+              <div class="product-footer">
+                <span class="product-price">₹300</span>
+                <button class="btn-add-cart" title="Add to Cart" data-action="add-to-cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag">Popular</span>
+              <img src="image/c14.jpeg" alt="Cold Brew">
+            </div>
+            <div class="product-body">
+              <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+              <h3 class="product-title">Nitro Cold Brew</h3>
+              <p class="product-desc">Steeped for 24 hours in cold filtered water for low acidity and sweet notes.</p>
+              <div class="product-footer">
+                <span class="product-price">₹115</span>
+                <button class="btn-add-cart" title="Add to Cart" data-action="add-to-cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag">Fresh Baked</span>
+              <img src="image/reese-cupcake.png" alt="Reese Cupcake">
+            </div>
+            <div class="product-body">
+              <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <h3 class="product-title">Reese Cupcake</h3>
+              <p class="product-desc">Decadent chocolate peanut butter cupcake with fluffy buttercream.</p>
+              <div class="product-footer">
+                <span class="product-price">₹180</span>
+                <button class="btn-add-cart" title="Add to Cart" data-action="add-to-cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seasonal Highlights Banner -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-8 col-12">
+          <div class="position-relative rounded-4 overflow-hidden h-100 shadow-md">
+            <img src="image/february.jpg" alt="Monthly Special Coffee and Drinks" class="w-100 h-100 object-fit-cover" style="min-height: 280px;">
+            <div class="position-absolute bottom-0 start-0 end-0 p-4 bg-dark bg-opacity-75 text-white">
+              <span class="badge bg-warning text-dark mb-2">Monthly Feature</span>
+              <h3 class="text-white mb-1">Seasonal Specialties & Handcrafted Blends</h3>
+              <p class="text-white-50 mb-0">Try our limited seasonal recipes infused with lavender, caramel fudge, and cardamom.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-12">
+          <div class="p-4 rounded-4 text-white h-100 d-flex flex-column justify-content-between shadow-md" style="background: linear-gradient(135deg, #24150c 0%, #3e2213 100%);">
+            <div>
+              <span class="badge bg-warning text-dark mb-3">Community First</span>
+              <h3 class="text-white mb-3">Host Your Next Event With Us</h3>
+              <p class="text-white-50 mb-4">From bridal showers and book clubs to team workshops, our venue and Coffee Trailer are ready for you.</p>
+            </div>
+            <a href="event-booking.html" class="btn-brew w-100 text-center">Book An Event</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Carousel Section -->
+  <section class="testimonial-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-pill pill-dark">What People Say</span>
+        <h2 class="display-6 fw-bold text-white">Our Happy Customers</h2>
+      </div>
+
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="testimonial-card">
+              <div class="star-rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "This coffee shop is straight out of Pinterest. Best coffee in town. The staff is amazing and has world-class foam art skills. A great place to unwind and feel right at home!"
+              </p>
+              <h3 class="testimonial-author">Sarah Jenkins</h3>
+              <span class="testimonial-city">Overland Park, KS</span>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-card">
+              <div class="star-rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "This really is a hidden gem of a coffeehouse. Great selection of craft coffee, teas, and local pastries. They make their own syrups without artificial additives. Truly worth stopping by!"
+              </p>
+              <h3 class="testimonial-author">Michael Brown</h3>
+              <span class="testimonial-city">Kansas City</span>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-card">
+              <div class="star-rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "Aesthetically pleasing, very spacious, and quiet most of the time. The perfect work and study place with high-speed WiFi and incredible iced lattes. 10/10 every time!"
+              </p>
+              <h3 class="testimonial-author">Emily Vance</h3>
+              <span class="testimonial-city">Wilmington</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Slide-In Cart Drawer -->
+  <div class="cart-drawer-overlay"></div>
+  <div class="cart-drawer">
+    <div class="cart-drawer-header">
+      <h4><i class="fa-solid fa-bag-shopping me-2"></i> Your Coffee Cart</h4>
+      <button class="cart-drawer-close" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-drawer-body"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal:</span>
+        <span class="cart-total-display">₹0.00</span>
+      </div>
+      <a href="beforecheckoutform.html" class="btn-brew w-100 text-center">
+        Proceed to Secure Checkout <i class="fa-solid fa-arrow-right ms-2"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Floating Cart Button -->
+  <button class="floating-cart-btn" aria-label="View Shopping Cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span class="floating-cart-badge" style="display: none;">0</span>
+  </button>
+
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <img src="image/logo.png" alt="Brew Haha Logo" style="height: 45px; background: #fff; padding: 2px; border-radius: 6px;">
+              <h3 class="mb-0">Brew Haha</h3>
+            </div>
+            <p>
+              Brew Haha Coffeehouse is a family-owned craft coffee shop dedicated to creating relaxing, community-centered experiences with small-batch roasted beans and fresh baked delights.
+            </p>
+            <div class="header-social mt-4">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-widget-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right small"></i> Home</a></li>
+            <li><a href="order-online.html"><i class="fa-solid fa-chevron-right small"></i> Order Online</a></li>
+            <li><a href="trailer.html"><i class="fa-solid fa-chevron-right small"></i> Coffee Trailer</a></li>
+            <li><a href="coffeecatering.html"><i class="fa-solid fa-chevron-right small"></i> Catering</a></li>
+            <li><a href="event-booking.html"><i class="fa-solid fa-chevron-right small"></i> Event Space</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-widget-title">Programs</h4>
+          <ul class="footer-links">
+            <li><a href="coffebeanssyrup.html"><i class="fa-solid fa-chevron-right small"></i> Wholesale Beans</a></li>
+            <li><a href="pastry.html"><i class="fa-solid fa-chevron-right small"></i> Wholesale Bakery</a></li>
+            <li><a href="fundraises.html"><i class="fa-solid fa-chevron-right small"></i> School Fundraisers</a></li>
+            <li><a href="coffee4heros.html"><i class="fa-solid fa-chevron-right small"></i> Coffee 4 Heroes</a></li>
+            <li><a href="donation.html"><i class="fa-solid fa-chevron-right small"></i> Donations</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h4 class="footer-widget-title">Stay Connected</h4>
+          <p class="small text-white-50 mb-3">Subscribe for secret seasonal menu drops, exclusive roast discounts, and cafe events.</p>
+          
+          <form class="footer-newsletter-form mb-4" id="newsletter-form">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Enter your email" required>
+              <button class="btn btn-warning fw-bold px-3" type="submit">Subscribe</button>
+            </div>
+          </form>
+
+          <div class="small text-white-50">
+            <div class="mb-2"><i class="fa-solid fa-location-dot text-warning me-2"></i> Sohna Road 13245, Overland Park</div>
+            <div><i class="fa-solid fa-phone text-warning me-2"></i> +91 9006847338</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <p class="mb-0">&copy; 2026 Brew Haha Coffeehouse. All Rights Reserved. Crafted with passion & fresh beans.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

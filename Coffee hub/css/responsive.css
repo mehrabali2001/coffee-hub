@@ -1,0 +1,238 @@
+/* ==========================================================================
+   COMPREHENSIVE MULTI-DEVICE RESPONSIVE STYLESHEET
+   Mobile (320px - 576px), Tablet (577px - 991px), Laptop (992px - 1199px), Desktop (1200px+)
+   ========================================================================== */
+
+/* Large Desktop screens (1200px and up) */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1180px;
+  }
+}
+
+/* Laptops & Tablets Landscape (992px to 1199px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  .navbar-nav .nav-link {
+    padding: 16px 10px !important;
+    font-size: 0.82rem;
+  }
+  .hero-image-card img {
+    height: 420px;
+  }
+}
+
+/* Tablet Portrait & Smaller Screens (max-width: 991.98px) */
+@media (max-width: 991.98px) {
+  /* Navigation */
+  .sticky-navbar {
+    padding: 8px 0;
+  }
+  .navbar-collapse {
+    background: #140c08 !important;
+    padding: 16px 20px;
+    border-radius: 14px;
+    margin-top: 10px;
+    border: 1px solid rgba(199, 138, 72, 0.25);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  }
+  .navbar-nav .nav-link {
+    padding: 12px 0 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    font-size: 0.95rem;
+  }
+  .navbar-nav .nav-link::after {
+    display: none;
+  }
+  .dropdown-menu {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: none !important;
+    padding-left: 15px !important;
+    box-shadow: none !important;
+  }
+  .dropdown-item {
+    padding: 8px 12px;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  /* Hero & Layout */
+  .hero-section {
+    padding: 50px 0 40px;
+    text-align: center;
+  }
+  .hero-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-stats {
+    justify-content: center;
+  }
+  .hero-image-card {
+    transform: none !important;
+    margin-top: 25px;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-image-card img {
+    height: 360px;
+  }
+
+  /* About section */
+  .about-section {
+    padding: 60px 0;
+  }
+  .about-img-box {
+    margin-bottom: 30px;
+  }
+  .about-img-box img {
+    height: 380px;
+  }
+
+  /* Form & Sticky columns */
+  .form-card {
+    padding: 30px 24px;
+  }
+  .sticky-top {
+    position: static !important;
+    top: auto !important;
+  }
+}
+
+/* Mobile Devices (max-width: 767.98px) */
+@media (max-width: 767.98px) {
+  .top-bar {
+    font-size: 0.76rem;
+    padding: 6px 0;
+  }
+  .main-header {
+    padding: 10px 0;
+  }
+  .brand-logo-wrap img {
+    height: 40px;
+  }
+  .brand-name {
+    font-size: 1.2rem;
+  }
+  .brand-tagline {
+    font-size: 0.68rem;
+  }
+
+  /* Hero Section Mobile */
+  .hero-title {
+    font-size: 2.1rem !important;
+    line-height: 1.2;
+  }
+  .hero-desc {
+    font-size: 0.98rem;
+    margin-bottom: 25px;
+  }
+  .hero-stats {
+    gap: 20px;
+    margin-top: 30px;
+    padding-top: 20px;
+  }
+  .stat-num {
+    font-size: 1.5rem;
+  }
+  .hero-image-card img {
+    height: 280px;
+  }
+  .hero-badge-float {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 12px;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+  .hero-tag-top {
+    top: 12px;
+    right: 12px;
+    font-size: 0.75rem;
+    padding: 5px 12px;
+  }
+
+  /* Buttons on Mobile */
+  .btn-brew, .btn-brew-outline {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 0.88rem;
+  }
+
+  /* Cards & Products */
+  .product-img-wrap {
+    height: 190px;
+  }
+  .feature-card {
+    padding: 22px 18px;
+  }
+  .form-card {
+    padding: 22px 16px;
+    border-radius: 16px;
+  }
+
+  /* Cart Drawer Fullscreen on Mobile */
+  .cart-drawer {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .floating-cart-btn {
+    bottom: 18px;
+    right: 18px;
+    width: 52px;
+    height: 52px;
+    font-size: 1.3rem;
+  }
+
+  /* Page Banner */
+  .page-banner {
+    padding: 40px 0;
+  }
+  .page-banner h1 {
+    font-size: 1.8rem;
+  }
+  .page-banner p {
+    font-size: 0.95rem;
+  }
+
+  /* Testimonials */
+  .testimonial-section {
+    padding: 60px 0;
+  }
+  .testimonial-card {
+    padding: 25px 18px;
+  }
+  .testimonial-text {
+    font-size: 1.05rem;
+  }
+
+  /* Footer */
+  .main-footer {
+    padding-top: 50px;
+  }
+  .footer-bottom {
+    margin-top: 40px;
+  }
+}
+
+/* Extra Small Phones (max-width: 400px) */
+@media (max-width: 400px) {
+  .hero-title {
+    font-size: 1.85rem !important;
+  }
+  .brand-name {
+    font-size: 1.05rem;
+  }
+  .brand-logo-wrap img {
+    height: 34px;
+  }
+  .header-icon-circle {
+    width: 36px;
+    height: 36px;
+    font-size: 0.95rem;
+  }
+}
