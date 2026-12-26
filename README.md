@@ -1,22 +1,40 @@
-# Brew Haha Coffeehouse (Coffee Hub)
+# ☕ Brew Haha Coffeehouse (Coffee Hub)
 
-A responsive multi-page static website for **Brew Haha Coffeehouse & Bakery**, featuring artisanal coffee, fresh daily pastries, online ordering with cart functionality, catering, event booking, and community programs.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-success?style=for-the-badge&logo=github)](https://mehrabali2001.github.io/coffee-hub/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Bootstrap 5](https://img.shields.io/badge/Bootstrap%205.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 
-## Features
+A responsive multi-page static website for **Brew Haha Coffeehouse & Bakery**, showcasing artisanal coffee, fresh daily pastries, online ordering with cart functionality, catering, event booking, and community programs.
 
-- Responsive multi-page layout built with **HTML5**, **CSS3**, **JavaScript**, and **Bootstrap 5.3**
-- Interactive coffee intro animation and homepage showcase (`index.html`, `home.html`)
-- Online menu & ordering flow (`order-online.html`, `beforecheckoutform.html`, `addtocart/`)
-- Dedicated pages for pastries, coffee beans & syrups, coffee trailer, catering, and event booking
-- Community & info pages (Coffee for Heroes, fundraisers, donations, location info, contact)
-- Icons via **Font Awesome 6.5** and typography via **Google Fonts**
-- Root `index.html` redirect for smooth hosting on **GitHub Pages**
+## 🌐 Live Demo
 
-## Project Structure
+**Visit the live website:** [https://mehrabali2001.github.io/coffee-hub/](https://mehrabali2001.github.io/coffee-hub/)
+
+*(Direct link to main page: [Brew Haha Coffeehouse](https://mehrabali2001.github.io/coffee-hub/Coffee%20hub/index.html))*
+
+## ✨ Key Features
+
+- **Responsive Multi-Page Design** — Works cleanly across desktop, tablet, and mobile screens using Bootstrap 5.3 and custom responsive CSS.
+- **Interactive Landing Experience** — Coffeehouse homepage with animated intro replay, showcase sections, and clear navigation.
+- **Online Ordering & Cart Flow** — Full menu catalog (`order-online.html`), pre-checkout form (`beforecheckoutform.html`), and shopping cart module (`addtocart/`).
+- **Dedicated Service & Product Pages** — Pastries & bakery, coffee beans & syrups, mobile coffee trailer, coffee catering, and event booking.
+- **Community & Contact Pages** — Coffee for Heroes, fundraisers, donations, location information, and contact page.
+- **Modern UI Polish** — Integrated **Font Awesome 6.5** icons, **Google Fonts**, and organized local image assets.
+
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript
+- **Framework & Libraries:** Bootstrap 5.3, Font Awesome 6.5, Google Fonts
+- **Hosting:** GitHub Pages
+
+## 📁 Project Structure
 
 ```text
 .
 ├── index.html                  # Root redirect to Coffee hub/index.html
+├── .nojekyll                   # Static serving on GitHub Pages
 ├── .gitignore
 ├── README.md
 └── Coffee hub/
@@ -39,22 +57,19 @@ A responsive multi-page static website for **Brew Haha Coffeehouse & Bakery**, f
     ├── index.js                # Main JavaScript
     ├── css/                    # Additional & responsive styles
     ├── addtocart/              # Shopping cart module
-    └── image/                  # Images & media assets
+    └── image/                  # Images & media assets (52 files)
 ```
 
-## Getting Started
+## 🚀 Run Locally
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/mehrabali2001/coffee-hub.git
-   cd coffee-hub
-   ```
-2. Open `index.html` (or `Coffee hub/index.html`) in your browser — or use VS Code **Live Server** for the best experience.
+```bash
+git clone https://github.com/mehrabali2001/coffee-hub.git
+cd coffee-hub
+```
 
-## Live Demo (GitHub Pages)
+Open `index.html` (or `Coffee hub/index.html`) in your browser — or use VS Code **Live Server** for the best local experience.
 
-Once pushed to GitHub:
-1. Go to your repository **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose branch `main` and folder `/ (root)`, then click **Save**.
-4. Your site will be live at `https://mehrabali2001.github.io/coffee-hub/` (the root `index.html` automatically redirects to the main site).
+## 👤 Author
+
+**Mehrab Ali**  
+GitHub: [@mehrabali2001](https://github.com/mehrabali2001)
